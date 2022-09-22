@@ -91,6 +91,8 @@ $ expo build:ios
 1. [Python](https://www.python.org/downloads/)
 1. [pip](https://pip.pypa.io/en/stable/installation/)
 
+## Installation Steps :walking:
+
 ### 1. Fork, clone locally & create a branch :fork_and_knife:
 
 Fork [Jan Dhan Darshak Backend](https://github.com/rudrakshi99/Jan-Dhan-Darshak) repository and clone at your local 
