@@ -16,6 +16,8 @@ K - Kushal
 S - Suyash
 ```
 
-# Team Photo
+# Team Photos
+
+![TEAM S P A R K S](https://user-images.githubusercontent.com/55245862/193422678-46a7f5e9-3a6d-4595-8e4e-4f6eba155e51.png)
 
 ![1_hTJxpkQxAhuBg5NFS7_-Hg](https://user-images.githubusercontent.com/55245862/191823939-570d61ef-384c-4ec7-bef3-8b699bc2c2c5.jpeg)
