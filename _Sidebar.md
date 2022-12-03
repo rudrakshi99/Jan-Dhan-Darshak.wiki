@@ -1,3 +1,5 @@
+
+![Screenshot from 2022-12-03 23-49-00](https://user-images.githubusercontent.com/55245862/205455890-cd9fe5bf-b73b-4885-9367-aa0e3fd52dad.png)
 # Getting Started
 * [Installation Guide](https://github.com/rudrakshi99/Jan-Dhan-Darshak/wiki/Getting-Started)
     - [Frontend](https://github.com/rudrakshi99/Jan-Dhan-Darshak/wiki/Getting-Started#frontend-installation)
