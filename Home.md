@@ -1,5 +1,7 @@
 # Smart India Hackathon
 
+<p align="center"> <img src="https://user-images.githubusercontent.com/55245862/156772177-691163b0-a0b0-4102-a945-37b4f281e4c4.jpeg" ></p>
+
 [Smart India Hackathon](https://www.sih.gov.in/) or SIH is a national level 36 hours long competition where students from all over India build solutions for problem statements provided by the different Ministries of India as well as the Industry. Most of these problem statements provided are of utmost importance to the Industry/Ministry and have a great social impact. Motivating students, increasing the technical importance and building towards a digital India is the main motive of this hackathon.
 
 # Problem Statement (RS1079)
