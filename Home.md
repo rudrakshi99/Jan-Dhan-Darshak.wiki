@@ -20,6 +20,6 @@ Software
 Miscellaneous
 
 # Demo Video
-<a href="https://drive.google.com/file/d/1RvZpRzmiMaOJDtdiVg_pIUkVfjakc8qb/view?usp=sharing"> <img src="https://user-images.githubusercontent.com/55245862/193422552-ef06b111-395b-4ad8-beaa-9843e66a21c7.png" alt="Demo Video" height='450' width='230'/> </a>
+<a href="https://youtube.com/shorts/6wAQ0XEChlI?feature=share"> <img src="https://user-images.githubusercontent.com/55245862/193422552-ef06b111-395b-4ad8-beaa-9843e66a21c7.png" alt="Demo Video" height='450' width='230'/> </a>
 
 <br class="Apple-interchange-newline">
